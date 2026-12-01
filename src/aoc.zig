@@ -96,7 +96,7 @@ fn fetchData(io: std.Io, allocator: std.mem.Allocator, url: []const u8) ![]u8 {
     errdefer writer.deinit();
     const result = try client.fetch(.{
         .location = .{ .url = url },
-        .privileged_headers = &[_]std.http.Header{
+        .extra_headers = &[_]std.http.Header{
             .{ .name = "Cookie", .value = "session=" ++ session[0..128] },
         },
         .response_writer = &writer.writer,
