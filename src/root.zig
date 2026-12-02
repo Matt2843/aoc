@@ -2,8 +2,8 @@ const std = @import("std");
 const aoc = @import("aoc.zig");
 
 const puzzles = .{
-    .{ .year = 2025, .day = 1, .solve = @import("2025/01.zig").solve },
     .{ .year = 2026, .day = 1, .solve = @import("2026/01.zig").solve },
+    .{ .year = 2026, .day = 2, .solve = @import("2026/02.zig").solve },
 };
 
 pub fn runLast(io: std.Io, allocator: std.mem.Allocator) !void {
